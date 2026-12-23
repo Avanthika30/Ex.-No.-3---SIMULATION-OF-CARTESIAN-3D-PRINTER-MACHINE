@@ -1,5 +1,5 @@
 # Ex. No.  - SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE
-### DATE: 
+### DATE: 23.12.26
 
 ## AIM:
 ### To simulate the construction of cartesian 3D printer and to get in-depth knowledge of mechatronics of cartesian 3D printers.
@@ -59,9 +59,14 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-3---SIMULATION-OF-CARTESIAN-3D-PRINTER-MACHINE/assets/113594316/e00b82b4-9aff-400f-9c57-288254dc3cd2)
 
 ## Output:
+<img width="1917" height="990" alt="image" src="https://github.com/user-attachments/assets/ad19eb4c-31b8-4c1b-9ab5-b92a4ca61876" />
+<img width="1917" height="987" alt="image" src="https://github.com/user-attachments/assets/7d4ddf1b-3281-46cb-b34b-84bfdad841b8" />
+<img width="1917" height="983" alt="image" src="https://github.com/user-attachments/assets/692753aa-0f2e-419e-8909-c68dae348e74" />
+<img width="1912" height="986" alt="image" src="https://github.com/user-attachments/assets/8e8f2473-8aca-482b-b39c-5c8ed7669aa5" />
+<img width="1917" height="986" alt="image" src="https://github.com/user-attachments/assets/d332d1f2-7709-4b1c-b7fe-e40b6ce3e9cf" />
 
-### Name: 
-### Register Number:
+### Name: AVANTHIKA.B
+### Register Number: 212224040039
 
 ## Result: 
 ### Thus the simulation on construction of cartesian 3D printer is completed & movement of axis along X, Y, & Z has been studied.
